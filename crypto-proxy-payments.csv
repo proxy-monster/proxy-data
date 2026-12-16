@@ -1,0 +1,34 @@
+provider,website,coins,monero,processor,card,cryptoId,paySource,checked,notes
+proxy.monster,https://proxy.monster,XMR BTC USDT USDC ETH LTC SOL TRX BNB DOGE,accepted,,yes,no,https://proxy.monster/payment-methods/crypto/,2026-12-16,Our own row.
+Bright Data,https://brightdata.com,,no,,yes,no-crypto,https://docs.brightdata.com/general/account/billing-and-pricing/payment-methods,2026-12-16,Residential zones without KYC were retired in November 2026.
+Oxylabs,https://oxylabs.io,,no,,yes,no-crypto,https://developers.oxylabs.io/help-center/billing-and-payments/what-forms-of-payment-do-you-accept,2026-12-16,Crypto is not accepted.
+Decodo (Smartproxy),https://decodo.com,BTC ETH LTC BCH XRP TRX DOGE BNB POL USDC SOL EURC,not-listed,CoinGate,yes,not-stated,https://help.decodo.com/docs/payment-methods,2026-12-16,
+IPRoyal,https://iproyal.com,BTC BCH ETH LTC TRX DOGE BNB POL SOL SHIB XRP DAI USDT USDC ADA AVAX ATOM,not-listed,CoinGate,yes,no,https://iproyal.com/other-proxies/buy-a-proxy-with-crypto-bitcoin/,2026-12-16,A 2024 blog post says KYC applies to every customer; the 2026 FAQ says it is not mandatory. We follow the FAQ.
+Webshare,https://www.webshare.io,,no,,yes,no-crypto,https://help.webshare.io/en/articles/8370525-which-payment-methods-can-i-use,2026-12-16,Crypto is not accepted.
+SOAX,https://soax.com,BTC ETH USDT USDC SOL,not-listed,,yes,yes,https://helpcenter.soax.com/en/articles/7127940-identity-verification-with-soax,2026-12-16,Two pages disagree on scope; both require ID when paying in crypto. Coins read from payment logos.
+Rayobyte,https://rayobyte.com,,no,,yes,no-crypto,https://portal.rayobyte.com/en/support/solutions/articles/64000256657-what-payment-methods-do-you-accept-,2026-12-16,Bitcoin is explicitly not accepted.
+ProxyEmpire,https://proxyempire.io,,not-listed,CoinGate or EukaPay,yes,processor-may,https://proxyempire.io/docs/what-payment-methods-do-you-accept/,2026-12-16,No coin list published.
+Proxy-Seller,https://proxy-seller.com,BTC USDT USDC BUSD BNB TRX TON,not-listed,Cryptomus,yes,not-stated,https://proxy-seller.com/faq/,2026-12-16,"Also sells through an x402 API paid in USDC on Base, without an account."
+DataImpulse,https://dataimpulse.com,,not-listed,"CoinGate, Triple-A",yes,yes,https://docs.dataimpulse.com/billing/payment-methods,2026-12-16,Crypto payments are available only to verified accounts.
+NodeMaven,https://nodemaven.com,BTC USDT ETH SOL,not-listed,"Coinbase Commerce, BTCPay",yes,not-stated,https://nodemaven.com/proxies/buy-proxy-with-crypto/,2026-12-16,Refunds of crypto payments require proof of wallet ownership.
+Proxy-Cheap,https://www.proxy-cheap.com,,not-listed,CoinGate,yes,no,https://support.proxy-cheap.com/hc/en-us/articles/24651077442973-Accepted-payment-methods,2026-12-16,"The $500 threshold applies to every payment method, crypto included."
+Infatica,https://infatica.io,,no,,yes,no-crypto,https://infatica.io/documentation/residential/,2026-12-16,No crypto option found.
+Geonode,https://geonode.com,,not-listed,,yes,not-stated,https://geonode.com/pricing,2026-12-16,Pricing FAQ mentions crypto; docs list cards and Apple Pay only.
+Proxidize,https://proxidize.com,,no,,yes,no-crypto,https://help.proxidize.com/account-and-billing/billing-and-subscriptions/how-to-change-your-payment-method,2026-12-16,Cards only.
+Massive,https://www.joinmassive.com,,no,,yes,no-crypto,https://www.joinmassive.com/license,2026-12-16,No crypto option found.
+Thordata,https://www.thordata.com,USDT,not-listed,,yes,not-stated,https://doc.thordata.com/doc/faq/product-problem/general-questions/what-payment-methods-are-supported,2026-12-16,The policy and the FAQ disagree on scope.
+ProxyWing,https://proxywing.com,BTC ETH USDT USDC PYUSD,no,Triple-A,yes,processor-may,https://proxywing.com/payment-methods,2026-12-16,
+anyIP,https://anyip.io,BTC XMR LTC USDT BNB ETH,native,,yes,no,https://anyip.io/crypto/buy-proxies-with-xmr-monero,2026-12-16,
+ASocks,https://asocks.com,,not-listed,,yes,no,https://asocks.com/en/compare/,2026-12-16,Coin list shown only inside the dashboard.
+PrivateByte,https://privatebyte.com,XMR USDT BTC ETH,native,,yes,no,https://privatebyte.com/crypto-proxies,2026-12-16,
+FineProxy,https://fineproxy.org,BTC ETH USDT USDC LTC DASH TRX TON,not-listed,,yes,no,https://fineproxy.org/payment-methods-delivery/,2026-12-16,
+Proxys.io,https://proxys.io,USDT BTC ETH,not-listed,,yes,not-stated,https://proxys.io/en,2026-12-16,"Coin list ends with ""etc."""
+QuanticData,https://quanticdata.io,BTC ETH USDT XMR,processor,,yes,no,https://quanticdata.io/buy-proxies-with-crypto/,2026-12-16,Free trial needs an SMS check.
+Proxmint,https://proxmint.com,USDT USDC BTC ETH SOL LTC XMR BNB TRX,processor,Cryptomus,no,no,https://proxmint.com/buy-proxies-with-crypto,2026-12-16,
+NyxonProxies,https://nyxonproxies.com,BTC ETH LTC SOL USDT XMR,processor,,no,no,https://nyxonproxies.com/crypto-proxies,2026-12-16,
+IPsterr,https://ipsterr.com,BTC XMR USDT ETH LTC USDC SOL,processor,NOWPayments,yes,no,https://ipsterr.com/terms-of-service,2026-12-16,
+FastProxy,https://fastproxy.io,BTC ETH USDT USDC LTC XMR SOL TRX DOGE,accepted,,no,no,https://fastproxy.io/legal/terms,2026-12-16,
+Nameless Proxy,https://namelessproxy.com,BTC USDT USDC ETH SOL LTC,no,,no,no,https://namelessproxy.com/crypto-proxies/,2026-12-16,
+IPwharf,https://ipwharf.com,XMR BTC USDT USDC ETH SOL LTC,native,,no,no,https://ipwharf.com/pay-with-crypto/,2026-12-16,
+CyberYozh,https://app.cyberyozh.com,BTC ETH LTC TRX BNB USDT,not-listed,UseGateway,yes,processor-may,https://app.cyberyozh.com/legal/refund/,2026-12-16,"KYC can be triggered on suspicious payments, crypto included."
+Shifter,https://shifter.io,USDT USDC,not-listed,,yes,not-stated,https://shifter.io/docs/resources/billing/,2026-12-16,
