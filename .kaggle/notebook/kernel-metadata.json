@@ -1,0 +1,15 @@
+{
+  "id": "proxymonster/proxy-kyc-index-quick-look",
+  "title": "Proxy KYC Index: a quick look",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "proxymonster/proxy-provider-kyc-index"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
