@@ -7,6 +7,8 @@ Open data on proxy providers, maintained by [proxy.monster](https://proxy.monste
 | Proxy KYC Index: when each provider asks for an identity check, what it asks for, and whether paying in crypto needs an ID | [proxy.monster/data/proxy-kyc-index](https://proxy.monster/data/proxy-kyc-index/) | [CSV](proxy-kyc-index.csv) · [JSON](proxy-kyc-index.json) |
 | Crypto payment matrix: coins listed, Monero (direct or via a processor), processor named, card option, ID to pay in crypto | [proxy.monster/data/crypto-proxy-payments](https://proxy.monster/data/crypto-proxy-payments/) | [CSV](crypto-proxy-payments.csv) · [JSON](crypto-proxy-payments.json) |
 
+Also on [Hugging Face](https://huggingface.co/datasets/proxy-monster/proxy-provider-kyc-index) (with an [explorer](https://huggingface.co/spaces/proxy-monster/proxy-kyc-index-explorer)) and [Kaggle](https://www.kaggle.com/datasets/proxymonster/proxy-provider-kyc-index), synced automatically from this repository.
+
 **Last checked: 16 December 2026. 33 providers.**
 
 ## Columns
