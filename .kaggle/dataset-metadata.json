@@ -2,11 +2,131 @@
   "title": "Proxy Provider KYC Index & Crypto Payments",
   "subtitle": "Which of 33 proxy providers ask for ID, and how each accepts crypto and Monero",
   "id": "KAGGLE_USERNAME/proxy-provider-kyc-index",
-  "licenses": [{ "name": "CC-BY-4.0" }],
-  "keywords": ["internet", "computer science", "cryptocurrency", "privacy", "tabular"],
-  "resources": [
-    { "path": "proxy-kyc-index.csv", "description": "KYC Index: when each proxy provider asks for an identity check, what it asks for, and whether paying in crypto needs an ID. One row per provider, with source link and check date." },
-    { "path": "crypto-proxy-payments.csv", "description": "Crypto payment matrix: coins listed, Monero (direct or via a processor), processor named, card option. One row per provider, with source link and check date." }
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
   ],
-  "description": "Open data on 33 proxy providers, maintained by [proxy.monster](https://proxy.monster/data/?utm_source=kaggle&utm_medium=dataset&utm_campaign=proxy-data). One row per provider, each row checked on the provider's own pages and linked to its source.\n\n## Files\n\n- **proxy-kyc-index.csv**: when each provider asks for an identity check (`idCheck`: never, listed-cases, always, not-stated), what documents it asks for, and whether paying in crypto needs an ID (`cryptoId`). Page: https://proxy.monster/data/proxy-kyc-index/\n- **crypto-proxy-payments.csv**: coins listed, Monero support (`monero`: native, processor, accepted, no, not-listed), the crypto processor named, card option. Page: https://proxy.monster/data/crypto-proxy-payments/\n\n## Method\n\nOnly the provider's own public pages (KYC policy, terms, help center, payment page). No accounts opened, nothing bought, nobody contacted. A rule that only shows inside a dashboard is `not-stated`. Each row has its source URL and the date of the check: rules change often, check the source before you rely on a row.\n\nDisclosure: proxy.monster is itself a proxy provider and is included as the first row.\n\n## Source and updates\n\nMirror of https://github.com/proxy-monster/proxy-data, synced automatically when the data changes. Also on Hugging Face: https://huggingface.co/datasets/proxy-monster/proxy-provider-kyc-index\n\nCorrections: open an issue on GitHub with the provider, the field and a link to the page that shows the change.\n\n## License\n\nCC BY 4.0. Cite \"proxy.monster\" with a link to https://proxy.monster/data/."
+  "keywords": [
+    "internet",
+    "computer science",
+    "cryptocurrency",
+    "privacy",
+    "tabular"
+  ],
+  "resources": [
+    {
+      "path": "proxy-kyc-index.csv",
+      "description": "KYC Index: when each proxy provider asks for an identity check, what it asks for, and whether paying in crypto needs an ID. One row per provider, with source link and check date.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider name",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "description": "Provider home page",
+            "type": "string"
+          },
+          {
+            "name": "idCheck",
+            "description": "When an identity check (KYC) applies: never, listed-cases (the provider names what triggers a check), always (every customer, at least for residential), not-stated",
+            "type": "string"
+          },
+          {
+            "name": "when",
+            "description": "When the check happens, in the provider's own terms",
+            "type": "string"
+          },
+          {
+            "name": "documents",
+            "description": "What the provider asks for",
+            "type": "string"
+          },
+          {
+            "name": "cryptoId",
+            "description": "ID asked to pay in crypto: no, yes, no-crypto (crypto not accepted), processor-may (the crypto processor may run its own check), not-stated",
+            "type": "string"
+          },
+          {
+            "name": "kycSource",
+            "description": "Provider page the row is based on",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "description": "Date of the check (YYYY-MM-DD)",
+            "type": "datetime"
+          },
+          {
+            "name": "notes",
+            "description": "Contradictions between the provider's pages and other caveats",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "crypto-proxy-payments.csv",
+      "description": "Crypto payment matrix: coins listed, Monero (direct or via a processor), processor named, card option. One row per provider, with source link and check date.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider name",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "description": "Provider home page",
+            "type": "string"
+          },
+          {
+            "name": "coins",
+            "description": "Coins listed by the provider, space-separated tickers",
+            "type": "string"
+          },
+          {
+            "name": "monero",
+            "description": "Monero: native (paid to the provider's own address), processor, accepted (listed, method not stated), no, not-listed",
+            "type": "string"
+          },
+          {
+            "name": "processor",
+            "description": "Crypto payment processor named by the provider",
+            "type": "string"
+          },
+          {
+            "name": "card",
+            "description": "Card payment offered: yes or no",
+            "type": "string"
+          },
+          {
+            "name": "cryptoId",
+            "description": "ID asked to pay in crypto: no, yes, no-crypto, processor-may, not-stated",
+            "type": "string"
+          },
+          {
+            "name": "paySource",
+            "description": "Provider page the row is based on",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "description": "Date of the check (YYYY-MM-DD)",
+            "type": "datetime"
+          },
+          {
+            "name": "notes",
+            "description": "Caveats",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ],
+  "description": "Open data on 33 proxy providers, maintained by [proxy.monster](https://proxy.monster/data/?utm_source=kaggle&utm_medium=dataset&utm_campaign=proxy-data). One row per provider, each row checked on the provider's own pages and linked to its source.\n\n## Files\n\n- **proxy-kyc-index.csv**: when each provider asks for an identity check (`idCheck`: never, listed-cases, always, not-stated), what documents it asks for, and whether paying in crypto needs an ID (`cryptoId`). Page: https://proxy.monster/data/proxy-kyc-index/\n- **crypto-proxy-payments.csv**: coins listed, Monero support (`monero`: native, processor, accepted, no, not-listed), the crypto processor named, card option. Page: https://proxy.monster/data/crypto-proxy-payments/\n\n## Method\n\nOnly the provider's own public pages (KYC policy, terms, help center, payment page). No accounts opened, nothing bought, nobody contacted. A rule that only shows inside a dashboard is `not-stated`. Each row has its source URL and the date of the check: rules change often, check the source before you rely on a row.\n\nDisclosure: proxy.monster is itself a proxy provider and is included as the first row.\n\n## Source and updates\n\nMirror of https://github.com/proxy-monster/proxy-data, synced automatically when the data changes. Also on Hugging Face: https://huggingface.co/datasets/proxy-monster/proxy-provider-kyc-index\n\nCorrections: open an issue on GitHub with the provider, the field and a link to the page that shows the change.\n\n## License\n\nCC BY 4.0. Cite \"proxy.monster\" with a link to https://proxy.monster/data/.",
+  "expectedUpdateFrequency": "monthly"
 }
