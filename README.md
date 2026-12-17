@@ -30,6 +30,12 @@ Open an issue with the provider, the field and a link to the page that shows the
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite "proxy.monster" with a link to https://proxy.monster/data/.
 
+## More from proxy.monster
+
+- [proxy-monster/mcp](https://github.com/proxy-monster/mcp): remote MCP server for Claude, ChatGPT and Cursor
+- [proxy-monster/docs](https://github.com/proxy-monster/docs): REST API, OpenAPI, proxy connection guides and code examples ([Discussions](https://github.com/proxy-monster/docs/discussions))
+- [proxy-monster/free-proxy-list](https://github.com/proxy-monster/free-proxy-list): free HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, tested every few minutes
+
 ## Changelog
 
 - 2026-12-16: first edition, 33 providers.
