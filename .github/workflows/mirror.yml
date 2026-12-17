@@ -2,8 +2,8 @@ name: Mirror to Hugging Face and Kaggle
 
 # Pushes the CSV files and the dataset cards to
 #   https://huggingface.co/datasets/proxy-monster/proxy-provider-kyc-index
-#   https://www.kaggle.com/datasets/<KAGGLE_USERNAME>/proxy-provider-kyc-index
-# Secrets: HF_TOKEN (write token), KAGGLE_USERNAME, KAGGLE_KEY. A missing secret skips that target.
+#   https://www.kaggle.com/datasets/proxymonster/proxy-provider-kyc-index
+# Secrets: HF_TOKEN (Hugging Face write token), KAGGLE_API_TOKEN (Kaggle API token). A missing secret skips that target.
 
 on:
   push:
@@ -21,8 +21,8 @@ jobs:
     timeout-minutes: 10
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: proxymonster
       HF_REPO: proxy-monster/proxy-provider-kyc-index
       KAGGLE_SLUG: proxy-provider-kyc-index
     steps:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install -q huggingface_hub kaggle
+      - run: pip install -q huggingface_hub 'kaggle>=1.8'
       - name: Stage the files
         run: |
           mkdir -p out
@@ -48,7 +48,7 @@ jobs:
                             commit_message="Sync from github.com/proxy-monster/proxy-data@" + os.environ["GITHUB_SHA"][:7])
           PY
       - name: Kaggle
-        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        if: env.KAGGLE_API_TOKEN != ''
         run: |
           mkdir -p kg
           cp *.csv kg/
