@@ -8,13 +8,13 @@
    "provider": "proxy.monster",
    "website": "https://proxy.monster",
    "coins": "XMR BTC USDT USDC ETH LTC SOL TRX BNB DOGE",
-   "monero": "accepted",
-   "processor": "",
+   "monero": "processor",
+   "processor": "Cryptio",
    "card": "yes",
    "cryptoId": "no",
    "paySource": "https://proxy.monster/payment-methods/crypto/",
-   "checked": "2026-12-16",
-   "notes": "Our own row."
+   "checked": "2026-12-17",
+   "notes": "Our own row. Crypto payments go through Cryptio, named in our privacy policy; a payment provider can apply its own checks."
   },
   {
    "provider": "Bright Data",
@@ -62,7 +62,7 @@
    "cryptoId": "no",
    "paySource": "https://iproyal.com/other-proxies/buy-a-proxy-with-crypto-bitcoin/",
    "checked": "2026-12-16",
-   "notes": "A 2024 blog post says KYC applies to every customer; the 2026 FAQ says it is not mandatory. We follow the FAQ."
+   "notes": "A 2024 blog post and the summary for AI assistants say every client is verified; the 2026 FAQ says it is not mandatory and the terms (15 October 2026) ask for it only where a service requires it. We follow the FAQ and the terms."
   },
   {
    "provider": "Webshare",

@@ -40,4 +40,5 @@ Open an issue with the provider, the field and a link to the page that shows the
 
 ## Changelog
 
+- 2026-12-17: proxy.monster: crypto processor added (Cryptio). IPRoyal: note completed, its pages disagree on who is checked.
 - 2026-12-16: first edition, 33 providers.
