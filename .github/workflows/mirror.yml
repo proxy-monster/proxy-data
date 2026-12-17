@@ -1,0 +1,57 @@
+name: Mirror to Hugging Face and Kaggle
+
+# Pushes the CSV files and the dataset cards to
+#   https://huggingface.co/datasets/proxy-monster/proxy-provider-kyc-index
+#   https://www.kaggle.com/datasets/<KAGGLE_USERNAME>/proxy-provider-kyc-index
+# Secrets: HF_TOKEN (write token), KAGGLE_USERNAME, KAGGLE_KEY. A missing secret skips that target.
+
+on:
+  push:
+    branches: [main]
+    paths: ["*.csv", "*.json", ".hf/**", ".kaggle/**", "LICENSE"]
+  workflow_dispatch:
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      HF_REPO: proxy-monster/proxy-provider-kyc-index
+      KAGGLE_SLUG: proxy-provider-kyc-index
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q huggingface_hub kaggle
+      - name: Stage the files
+        run: |
+          mkdir -p out
+          cp *.csv *.json LICENSE out/
+          cp .hf/README.md out/README.md
+      - name: Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          api.create_repo(os.environ["HF_REPO"], repo_type="dataset", exist_ok=True)
+          api.upload_folder(folder_path="out", repo_id=os.environ["HF_REPO"], repo_type="dataset",
+                            commit_message="Sync from github.com/proxy-monster/proxy-data@" + os.environ["GITHUB_SHA"][:7])
+          PY
+      - name: Kaggle
+        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        run: |
+          mkdir -p kg
+          cp *.csv kg/
+          sed "s/KAGGLE_USERNAME/${KAGGLE_USERNAME}/" .kaggle/dataset-metadata.json > kg/dataset-metadata.json
+          kaggle datasets version -p kg -m "Sync from GitHub ${GITHUB_SHA::7}" \
+            || kaggle datasets create -p kg --public
